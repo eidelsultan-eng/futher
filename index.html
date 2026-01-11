@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قصر الإمام للأثاث | فخامة القصور في منزلك</title>
+    <meta name="description"
+        content="اكتشف أرقى تصاميم الأثاث المنزلي الكلاسيكي والحديث مع قصر الإمام للأثاث. غرف نوم، غرف معيشة، ومكاتب بتصاميم ملكية وجودة استثنائية.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#E2B13C">
+    <link rel="apple-touch-icon" href="icon-512.png">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h2 style="color: var(--primary-color); font-weight: 800; margin: 0;">قصر الإمام</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#categories">الأقسام</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#about">عن القصر</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">اطلب الآن</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content fade-in">
+            <h1>اجعل منزلك <span>قصراً</span> ملكياً</h1>
+            <p>قصر الإمام للأثاث يقدم لك مزيجاً ساحراً بين عبق الماضي وحداثة الحاضر، لنخلق لك مساحة تليق بمقامك.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary">تسوق الآن</a>
+                <a href="#categories" class="btn"
+                    style="color: white; border: 1px solid white; margin-right: 1rem;">استكشف الأقسام</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories">
+        <div class="section-title">
+            <h2>أقسامنا المميزة</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="categories-grid">
+            <div class="category-card">
+                <img src="modern_bedroom_cat_1768140350252.png" alt="غرف نوم">
+                <div class="category-overlay">
+                    <h3>غرف نوم عصرية</h3>
+                    <p>راحة مطلقة بتصاميم ذكية</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="luxury_dining_cat_1768140368382.png" alt="غرف طعام">
+                <div class="category-overlay">
+                    <h3>غرف طعام فاخرة</h3>
+                    <p>أناقة تناسب ضيافتك</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="elegant_office_cat_1768140383959.png" alt="مكاتب">
+                <div class="category-overlay">
+                    <h3>مكاتب واحترافية</h3>
+                    <p>بيئة عمل ملهمة وهادئة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="section-title">
+            <h2>أحدث الإصدارات</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="curved_sofa_prod_1768140428101.png" alt="كنبة منحنية">
+                </div>
+                <div class="product-info">
+                    <h3>كنبة "أورا" المنحنية</h3>
+                    <p class="product-price">15,000 ج.م</p>
+                    <button class="order-btn" onclick="orderNow('كنبة أورا المنحنية')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="smart_bed_prod_1768140442661.png" alt="سرير ذكي">
+                </div>
+                <div class="product-info">
+                    <h3>سرير "لوموس" الذكي</h3>
+                    <p class="product-price">28,500 ج.م</p>
+                    <button class="order-btn" onclick="orderNow('سرير لوموس الذكي')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="glass_table_prod_1768140458744.png" alt="طاولة زجاج">
+                </div>
+                <div class="product-info">
+                    <h3>طاولة "كريستال" للطعام</h3>
+                    <p class="product-price">12,200 ج.م</p>
+                    <button class="order-btn" onclick="orderNow('طاولة كريستال للطعام')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="ergonomic_desk_prod_1768140474637.png" alt="مكتب مريح">
+                </div>
+                <div class="product-info">
+                    <h3>مكتب "نيو-تيك" الاحترافي</h3>
+                    <p class="product-price">9,800 ج.م</p>
+                    <button class="order-btn" onclick="orderNow('مكتب نيو-تيك الاحترافي')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background: var(--bg-card);">
+        <div class="section-title">
+            <h2>عن قصر الإمام للأثاث</h2>
+            <div class="underline"></div>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">نحن في قصر الإمام نؤمن أن الأثاث هو روح المنزل. نتخصص في
+                صناعة القطع التي تجمع بين الفخامة والراحة، مع التزامنا التام بأعلى معايير الجودة والحرفية العربية
+                الأصيلة.</p>
+            <div style="display: flex; justify-content: center; gap: 3rem;">
+                <div>
+                    <h3 style="color: var(--primary-color); font-size: 2.5rem;">+10</h3>
+                    <p>سنوات خبرة</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--primary-color); font-size: 2.5rem;">+500</h3>
+                    <p>مشروع منجز</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--primary-color); font-size: 2.5rem;">+1k</h3>
+                    <p>عميل سعيد</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3 style="color: var(--primary-color); margin-bottom: 1rem;">قصر الإمام</h3>
+                <p>نصمم لك الفخامة التي تستحقها في كل زاوية من منزلك.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#categories">الأقسام</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <p><i class="fas fa-phone"></i> 01234567890</p>
+                <p><i class="fas fa-envelope"></i> info@qasr-alimam.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> القاهرة، مصر</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>جميع الحقوق محفوظة &copy; 2024 قصر الإمام للأثاث</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

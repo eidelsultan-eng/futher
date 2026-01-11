@@ -1,0 +1,17 @@
+{
+  "name": "قصر الإمام للأثاث",
+  "short_name": "قصر الإمام",
+  "description": "أرقى تصاميم الأثاث المنزلي الكلاسيكي والحديث",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#E2B13C",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
